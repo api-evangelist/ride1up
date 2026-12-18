@@ -64,5 +64,91 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Ride1UP is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
-- https://ride1up.com
+Ride1UP designs and sells high-performance electric bicycles and related accessories. The company offers a range of e‑bikes featuring powerful motors, long‑range batteries, and integrated smart technology. Their online platform provides product information, dealer locations, and a support portal for owners. Ride1UP aims to make electric mobility accessible and enjoyable for a broad audience, emphasizing quality, performance, and value. The brand is recognized for its innovative designs and commitment to customer service, with a growing community of riders worldwide.
+
+**Areas:** Company · ElectricBikes · Mobility · E-bike · Retail · Technology
+
+## Ride1UP on APIs.io
+
+Everything profiled for Ride1UP is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/ride1up/](https://apis.io/providers/ride1up/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Ride1UP API](https://apis.io/apis/ride1up/ride1up-api/) — API referenced on support portal but no machine-readable spec found.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Ride1UP Domain Security](https://apis.io/security/ride1up/ride1up-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://ride1up.com)
+- [Sign up](https://ride1up.com/affiliate-home/register/)
+- [Support](https://support.ride1up.com/)
+- [Blog](https://ride1up.com/blog/)
+- [Terms of service](https://ride1up.com/terms-and-conditions/)
+- [Privacy policy](https://ride1up.com/privacy-policy/)
+
+## API Evangelist rating
+
+**Kin Score 14.6** — emerging · rubric 0.27.0 · scored 2026-12-17
+
+| Facet | Score |
+|---|---|
+| Discoverability | 57.1 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 7.1 |
+| Access clarity | 34.2 |
+
+**Agent readiness 20.4** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 19.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/ride1up/](https://apis.io/providers/ride1up/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Ride1UP: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/ride1up/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
